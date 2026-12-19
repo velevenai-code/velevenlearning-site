@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script>
+      try {
+        var stored = localStorage.getItem("color-scheme");
+        if (stored === "light" || stored === "dark") {
+          document.querySelector('meta[name="color-scheme"]').setAttribute("content", stored);
+        }
+      } catch (error) {
+        /* Keep the system scheme when storage is blocked. */
+      }
+    </script>
+    <title>Veleven Learning</title>
+    <meta
+      name="description"
+      content="Grade 4 and Grade 5 Washington homeschooling with open curriculum and a Socratic tutor."
+    />
+    <link rel="canonical" href="https://velevenlearning.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Veleven Learning" />
+    <meta property="og:url" content="https://velevenlearning.com/" />
+    <meta property="og:title" content="Veleven Learning" />
+    <meta
+      property="og:description"
+      content="Grade 4 and Grade 5 Washington homeschooling with open curriculum and a Socratic tutor."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Veleven Learning" />
+    <meta
+      name="twitter:description"
+      content="Grade 4 and Grade 5 Washington homeschooling with open curriculum and a Socratic tutor."
+    />
+    <script type="module" crossorigin src="/assets/index-CA93ACMp.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CSLPFNlY.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

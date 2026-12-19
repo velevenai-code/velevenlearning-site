@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["TEAMID.com.velevenlearning.app"],
+        "components": [
+          { "/": "/" },
+          { "/": "/privacy" },
+          { "/": "/terms" },
+          { "/": "/support" },
+          { "/": "/licenses" }
+        ]
+      }
+    ]
+  }
+}
